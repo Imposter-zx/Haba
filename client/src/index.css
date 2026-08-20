@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #111721;
+    color: #f8fafc;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+/* Moroccan Geometric Zellige Texture Overlay */
+.zellige-pattern {
+  background-color: #141c26;
+  background-image: 
+    radial-gradient(#e76f51 0.75px, transparent 0.75px), 
+    radial-gradient(#2a9d8f 0.75px, #141c26 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+.moroccan-border {
+  border: 2px solid #e9c46a;
+  box-shadow: 0 0 15px rgba(233, 196, 106, 0.25), inset 0 0 15px rgba(233, 196, 106, 0.1);
+}
+
+.terracotta-glow {
+  box-shadow: 0 0 20px rgba(231, 111, 81, 0.5);
+}
+
+.ruby-glow {
+  box-shadow: 0 0 25px rgba(230, 57, 70, 0.8);
+}
+
+/* Custom Scrollbar for Killfeed & Player Lists */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(231, 111, 81, 0.5);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(231, 111, 81, 0.8);
+}
