@@ -1,0 +1,1 @@
+{"buildCommand": "npm run build --workspace=shared && npm run build --workspace=client", "outputDirectory": "client/dist", "framework": "vite"}
