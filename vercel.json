@@ -1,1 +1,1 @@
-{"buildCommand": "npm run build --workspace=shared && npm run build --workspace=client", "outputDirectory": "client/dist", "framework": "vite"}
+{"installCommand": "npm install --include=dev", "buildCommand": "cd shared && npm run build && cd ../client && npm run build", "outputDirectory": "client/dist", "framework": "vite"}
